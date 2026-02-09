@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ReportProject", "ReportProject.csproj", "{AEFED3BB-C0B7-4889-8B3B-1C41ADDBD77E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebReport", "..\WebReport\WebReport.csproj", "{967539B3-C1A3-42D3-AE54-E04BD492DFFE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AEFED3BB-C0B7-4889-8B3B-1C41ADDBD77E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AEFED3BB-C0B7-4889-8B3B-1C41ADDBD77E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AEFED3BB-C0B7-4889-8B3B-1C41ADDBD77E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AEFED3BB-C0B7-4889-8B3B-1C41ADDBD77E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{967539B3-C1A3-42D3-AE54-E04BD492DFFE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{967539B3-C1A3-42D3-AE54-E04BD492DFFE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{967539B3-C1A3-42D3-AE54-E04BD492DFFE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{967539B3-C1A3-42D3-AE54-E04BD492DFFE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {429371E7-6FFA-4045-80E1-B3EAA0E29B0F}
+	EndGlobalSection
+EndGlobal

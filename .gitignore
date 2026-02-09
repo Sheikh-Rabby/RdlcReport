@@ -1,0 +1,78 @@
+## ===============================
+## .NET / Visual Studio
+## ===============================
+
+# Build results
+bin/
+obj/
+out/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VS Code
+.idea/
+.vscode/
+
+# ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+
+# Logs
+*.log
+
+# Debug / Release
+Debug/
+Release/
+
+# Publish output
+publish/
+wwwroot/lib/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# Test results
+TestResults/
+coverage/
+coverage.cobertura.xml
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup & temp
+*.bak
+*.tmp
+*.temp
+*.old
+
+# Entity Framework
+Migrations/*.csproj
+**/Migrations/*.Designer.cs
+
+# Secrets
+secrets.json
+*.pfx
+*.cer
+*.key
+
+# Docker
+docker-compose.override.yml
+
+# Node (if used)
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Reports / RDLC temp
+*.rdlc~
+*.rdl.data
